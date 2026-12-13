@@ -7,11 +7,11 @@ const nextConfig = {
     name: 'Spek KASM registry',
     description: 'My store for Kasm supported workspaces.',
     icon: '/img/logo.svg',
-    listUrl: 'https://frankvanderspek.github.io/spekkasmregistry/',
+    listUrl: 'https://frankvanderspek.github.io/spekkasmregistry/1.1/',
     contactUrl: 'https://kasmweb.com/support',
   },
   reactStrictMode: true,
-  basePath: '/kasm-registry/1.0',
+  basePath: 'https://frankvanderspek.github.io/spekkasmregistry/',
   trailingSlash: true,
   images: {
     unoptimized: true,
