@@ -11,7 +11,7 @@ const nextConfig = {
     contactUrl: 'https://kasmweb.com/support',
   },
   reactStrictMode: true,
-  basePath: '/spekkasmregistry',
+  basePath: '/site',
   trailingSlash: true,
   images: {
     unoptimized: true,
