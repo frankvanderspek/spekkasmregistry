@@ -11,7 +11,7 @@ const nextConfig = {
     contactUrl: 'https://github.com/frankvanderspek',
   },
   reactStrictMode: true,
-  basePath: '/spekkasmregistry/1.1',
+  basePath: '/1.1',
   trailingSlash: true,
   images: {
     unoptimized: true,
