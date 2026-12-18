@@ -6,12 +6,12 @@ const nextConfig = {
   env: {
     name: 'Spek KASM registry',
     description: 'My store for Kasm supported workspaces.',
-    icon: 'https://github.com/frankvanderspek/spekkasmregistry/1.1/icon.png',
+    icon: 'https://github.com/frankvanderspek/spekkasmregistry/tree/1.1/site/public/icon.png',
     listUrl: 'https://github.com/frankvanderspek/spekkasmregistry/',
     contactUrl: 'https://github.com/frankvanderspek',
   },
   reactStrictMode: true,
-  basePath: '/1.1',
+  basePath: '/',
   trailingSlash: true,
   images: {
     unoptimized: true,
